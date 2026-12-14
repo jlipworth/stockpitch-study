@@ -4,7 +4,7 @@
 #
 # Build and push using: ./ci/build-image.sh --push
 
-FROM python:3.12-slim
+FROM python:3.13-slim
 
 ENV DEBIAN_FRONTEND=noninteractive
 
